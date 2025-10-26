@@ -1,0 +1,18 @@
+html, body {
+  scroll-behavior: smooth;
+}
+
+.carousel-inner > .carousel-item {
+  transition: opacity 1s ease-in-out;
+}
+
+button.scroll-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 1050;
+}
+/* index.css ou Login.module.css */
+body {
+  background: linear-gradient(to right, #e0eafc, #8fbaf7);
+}
